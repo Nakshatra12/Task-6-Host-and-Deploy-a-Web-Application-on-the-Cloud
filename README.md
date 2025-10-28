@@ -25,32 +25,59 @@ By completing this task, I learned how to:
 Created a simple HTML file named `index.html`:
 
 <!DOCTYPE html>
+
 <html lang="en">
+  
 <head>
+  
   <meta charset="UTF-8" />
+  
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
   <title>My Cloud App</title>
+  
   <style>
+    
     body {
+      
       text-align: center;
+      
       font-family: Arial, sans-serif;
+      
       margin-top: 10%;
+      
       background-color: #eef5ff;
+      
     }
+    
     h1 {
+      
       color: #3366cc;
+      
     }
+    
     p {
+      
       color: #444;
+      
       font-size: 18px;
+      
     }
+    
   </style>
+  
 </head>
+
 <body>
+  
   <h1>☁ Hello from the Cloud!</h1>
+  
   <p>This is my first web app hosted on AWS S3.</p>
+  
 </body>
+
 </html>
+
 
 ### 2️⃣ Create S3 Bucket
 
@@ -83,17 +110,29 @@ Saved changes
 ### 5️⃣ Add Bucket Policy
 
 Added a public-read policy:
+
 {
+
   "Version": "2012-10-17",
+  
   "Statement": [
-    {
-      "Sid": "PublicReadGetObject",
-      "Effect": "Allow",
-      "Principal": "*",
-      "Action": "s3:GetObject",
-      "Resource": "arn:aws:s3:::my-cloud-app-nakshatra/*"
-    }
-  ]
+  
+  {
+  
+   "Sid": "PublicReadGetObject",
+   
+   "Effect": "Allow",
+ 
+   "Principal": "*",
+   
+   "Action": "s3:GetObject",
+   
+   "Resource": "arn:aws:s3:::my-cloud-app-nakshatra/*"
+   
+  }
+  
+]
+  
 }
 
 ### 6️⃣ Make Objects Public
