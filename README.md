@@ -15,7 +15,6 @@ By completing this task, I learned how to:
 - **AWS S3** (Static Website Hosting)
 - **Web Browser**
 - **VS Code** (for editing HTML/CSS)
-- **GitHub** (optional, for source code)
 
 ---
 
@@ -81,31 +80,22 @@ Created a simple HTML file named `index.html`:
 
 ### 2️⃣ Create S3 Bucket
 
-Opened AWS Console → S3
-
-Clicked Create Bucket
-
-Gave a unique bucket name: my-cloud-app-nakshatra
-
-Selected region: Asia Pacific (Mumbai)
-
-Un-checked “Block all public access”
-
-Created the bucket ✅
+- Opened AWS Console → S3
+- Clicked Create Bucket
+- Gave a unique bucket name: my-cloud-app-nakshatra
+- Un-checked “Block all public access”
+- Created the bucket ✅
 
 ### 3️⃣ Upload Website Files
 
-Uploaded index.html to the S3 bucket using Upload → Add files.
+- Uploaded index.html to the S3 bucket using Upload → Add files.
 
 ### 4️⃣ Enable Static Website Hosting
 
-Opened Properties tab
-
-Scrolled to Static website hosting → Edit
-
-Enabled hosting and set index document to index.html
-
-Saved changes
+- Opened Properties tab
+- Scrolled to Static website hosting → Edit
+- Enabled hosting and set index document to index.html
+- Saved changes
 
 ### 5️⃣ Add Bucket Policy
 
@@ -137,15 +127,13 @@ Added a public-read policy:
 
 ### 6️⃣ Make Objects Public
 
-Selected index.html
-
-Clicked Actions → Make public using ACL
-
-Confirmed ✅
+- Selected index.html
+- Clicked Actions → Make public using ACL
+- Confirmed ✅
 
 ### 7️⃣ Verify Deployment
 
-Visited the S3 website endpoint → saw the live “Hello Cloud!” page 🌐
+- Visited the S3 website endpoint → saw the live “Hello Cloud!” page 🌐
 
 ### Screenshots
 
@@ -157,7 +145,7 @@ Visited the S3 website endpoint → saw the live “Hello Cloud!” page 🌐
 
 ### 🧹 Cleanup
 
-To avoid charges:
+- To avoid charges:
 
 1.Empty the bucket
 
